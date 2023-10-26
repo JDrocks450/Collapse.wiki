@@ -51,4 +51,4 @@ The `GameplayScreen` hosts the Gameplay for Collapse.
 As you can see above, the `StartGame` function will clean-up the previous session and load the new level. 
 _If your levels require custom logic to be loaded, you should do so in this function._
 
-Since `GameBoard` inherits `GameObject` it can be added to the `GlacierEngine` object graph using the `GameObjectManager` referenced in the above example. 
+Since `GameBoard` inherits `GameObject` it can be added to the _GlacierEngine object graph_ using the `GameObjectManager` referenced in the above example. 
